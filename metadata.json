@@ -1,0 +1,7 @@
+{
+  "name": "AR Control Net System",
+  "description": "Una aplicación web para la gestión integral de clientes, tickets, facturación y operaciones de red para proveedores de servicios de internet, con integración de IA para análisis técnico.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
